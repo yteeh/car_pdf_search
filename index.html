@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>电路图PDF智能搜索系统</title>
+    <meta name="description" content="专注于电路图PDF的智能搜索与展示网站" />
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:;
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:;
+        style-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob:;
+        img-src 'self' data: blob:;
+        font-src 'self' data: blob:;
+        connect-src 'self' ws: wss: http: https: data: blob:;
+        frame-src 'self' data: blob:;
+        worker-src 'self' blob: data:;
+        media-src 'self' data: blob:;
+        object-src 'none';
+        base-uri 'self';
+        form-action 'self';
+        frame-ancestors 'none';
+        upgrade-insecure-requests;
+    ">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

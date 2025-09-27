@@ -1,0 +1,232 @@
+{
+  "pdf_file": "陕汽_轩德翼3_整车电路图【玉柴ECI-CFV天然气系统_Econtrol120针ECU】【国六】分页版.pdf",
+  "extraction_time": "2025-09-27T01:15:29.105169",
+  "total_pages": 23,
+  "pages": [
+    {
+      "page_number": 1,
+      "title": "电源起动",
+      "tags": [
+        "电源起动",
+        "工艺会签",
+        "陕汽汽车集团"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 2,
+      "title": "电源起动",
+      "tags": [
+        "电源起动",
+        "工艺会签",
+        "陕汽汽车集团"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 3,
+      "title": "组合仪表",
+      "tags": [
+        "组合仪表",
+        "工艺会签",
+        "陕汽汽车集团"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 4,
+      "title": "左右转向灯/报警灯/制动灯/门灯控制",
+      "tags": [
+        "左右转向灯",
+        "报警灯",
+        "制动灯"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 5,
+      "title": "雨刮/驾驶室翻转/工作灯/灯光调节",
+      "tags": [
+        "雨刮",
+        "驾驶室翻转",
+        "工作灯"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 6,
+      "title": "DCM/转向语音提示器",
+      "tags": [
+        "DCM",
+        "转向语音提示器",
+        "工艺会签"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 7,
+      "title": "10寸中控屏（高/低配）/四方位",
+      "tags": [
+        "10寸中控屏（高/低配）",
+        "高/低配",
+        "四方位"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 8,
+      "title": "空调控制器",
+      "tags": [
+        "空调控制器",
+        "工艺会签",
+        "陕汽汽车集团"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 9,
+      "title": "逆变电源/点烟器/24V电源插座/AEBS",
+      "tags": [
+        "逆变电源",
+        "点烟器",
+        "24V电源插座"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 10,
+      "title": "轴差/轮差/取力器/ADAS",
+      "tags": [
+        "轴差",
+        "轮差",
+        "取力器"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 11,
+      "title": "ECAS/远程排放终端/4G车载终端",
+      "tags": [
+        "ECAS",
+        "远程排放终端",
+        "4G车载终端"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 12,
+      "title": "国产KNORR EBS+ESC",
+      "tags": [
+        "国产KNORR",
+        "EBS",
+        "ESC"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 13,
+      "title": "国产WABCO EBS+ESC",
+      "tags": [
+        "国产WABCO",
+        "EBS",
+        "ESC"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 14,
+      "title": "国产WABCO ABS+ESC",
+      "tags": [
+        "国产WABCO",
+        "ABS",
+        "ESC"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 15,
+      "title": "国产KNORR ABS+ESC",
+      "tags": [
+        "国产KNORR",
+        "ABS",
+        "ESC"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 16,
+      "title": "ABS",
+      "tags": [
+        "ABS"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 17,
+      "title": "收放机械总成（五寸屏）",
+      "tags": [
+        "收放机械总成",
+        "五寸屏"
+
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 18,
+      "title": "京威独立暖风/埃贝赫独立暖风/伊顿变速箱",
+      "tags": [
+        "京威独立暖风",
+        "埃贝赫独立暖风",
+        "伊顿变速箱"
+
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 19,
+      "title": "玉柴国六天然气ECI-CFVECU",
+      "tags": [
+        "玉柴国六天然气ECI-CFVECU"
+
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 20,
+      "title": "京威独立暖风/埃贝赫独立暖风/伊顿变速箱",
+      "tags": [
+        "京威独立暖风",
+        "埃贝赫独立暖风",
+        "伊顿变速箱"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 21,
+      "title": "福伊特缓速器/法士特缓速器",
+      "tags": [
+        "福伊特缓速器",
+        "法士特缓速器"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 22,
+      "title": "紧急呼叫系统及紧急呼叫系统时智能中控",
+      "tags": [
+        "紧急呼叫系统",
+        "紧急呼叫系统时智能中控"
+      ],
+      "text_preview": ""
+    },
+    {
+      "page_number": 23,
+      "title": "新法规天行健",
+      "tags": [
+        "新法规天行健"
+      ],
+      "text_preview": ""
+    }
+]
+}
+    
